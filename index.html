@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<html>
+    <head>
+        <title>My Web Page</title>
+<<<<<<< HEAD
+       <link rel="stylesheet" type = "text/css" href="14_11_2024.css" />
+        
+=======
+        <link rel = "stylesheet" type = "text/css" herf = "14_11_2024.css" /> 
+>>>>>>> 8337848d1901307f93446b3435e69d64d4643c92
+    </head>
+
+    <body onload="document.body.style.backgroundColor='pink'; welcomeFunction()"
+          onresize="document.body.style.backgroundColor='lightblue'"
+          
+          onkeydown="document.body.style.backgroundColor='white'"
+          onkeyup="document.body.style.backgroundColor='lightyellow'">>
+
+          <script>
+              function welcomeFunction(){
+                alert("Welcome!");
+              }
+              function keydownFunction(){
+                document.getElementById("name").style.backgroundColor="yellow";
+              }
+              function changecolor(){
+                document.getElementById("name").style.backgroundColor="lightblue";
+              }
+          </script>
+          Enter your name : <input type="text" id="name" onkeyup="changecolor()"onkeydown="keydownFunction()">
+        <p>
+            <strong> Intorduction to Informations System</strong>
+        </p>
+        <p class="centered">
+            
+            <em>
+            Sadık Emre Cengiz
+            <br>
+            150230054
+            </em>
+        </p>
+        <a class ="center-icon" href="https://github.com/itu-itis24-cengizs23"><img src="github_icon.png"></a>
+        <p> <strong>Courses That I am Taking </strong></p>
+        <ol>
+             <strong><li>BBF 101E- Introduction to Informations System</li></strong>
+            <li>FIZ 101E - Physic1</li>
+            <li>Mat 281E - Linear Algebra and Applications</li>
+            <li>BLG113E - Introductions to Computer Engineering and Ethics</li>
+            <li>MAT103E - Mathematics</li>
+        </ol>
+
+        <h1 onmouseover="style.color='orange'; style.backgroundColor='lightgreen'"
+            onmouseout="stylecolor='red'; style.backgroundColor=' '"> <strong> Bees</strong></h1>
+        <p> The Universe of Bees</p>
+        <ul>
+            <li>Apis Mellifera</li>
+            <li>Agapostemon</li>
+            <li>Halictus</li>
+            <li>Colletes</li>
+            <li>Apidae</li>
+            <ul>
+                <li>Bombus</li>
+            </ul>
+        </ul>
+        
+        <p><img src="bees.jpg"></p>
+        <p><a href="https://en.wikipedia.org/wiki/Bee">Click here for more information</a></p>
+        <table>
+            <tr>
+                <th>Family</th>
+                <th>Genus</th>
+            </tr>
+
+            <tr>
+                <th>Apidae</th>
+                <th>Apis</th>
+            </tr>
+
+            <tr>
+                <th>Halictidae</th>
+                <th>Agapostemon</th>
+            </tr>
+
+            <tr>
+                <th>Halictidae</th>
+                <th>Halictus</th>
+            </tr>
+
+            <tr>
+                <th>Colletidae</th>
+                <th>Colletes</th>
+            </tr>
+
+            <tr>
+                <th>Apidae</th>
+                <th>Bombus</th>
+            </tr>
+        </table>
+
+        <pre>
+                          Are you a beekeper?
+
+            This web page is right for you! I hope you enjoy it             
+        </pre>
+    </body>
+</html>
